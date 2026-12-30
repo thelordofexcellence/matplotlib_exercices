@@ -10,6 +10,9 @@ Open [main.ipynb](main.ipynb) to see the code and the charts directly on GitHub.
 - **Bar charts:** simple and grouped bars
 - **Scatter plots:** color, size, transparency and colorbars
 - **Histograms:** single and overlapping distributions
+- **Box plots:** comparing the spread and outliers of several groups
+- **Stairs charts:** step values between edges
+- **Heatmaps:** colored grid with a colorbar and a value in each cell
 
 The data is either made up or randomly generated, so there is nothing to download.
 
